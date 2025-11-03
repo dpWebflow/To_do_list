@@ -1,0 +1,55 @@
+body {
+	font-family: Arial, sans-serif;
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+
+.header {
+
+	background-color: #f4f4f4;
+	padding: 20px;
+	text-align: center;
+}
+
+
+.addBtn {
+	cursor: pointer;
+	background-color: #5cb85c;
+	color: white;
+	border: none;
+	padding: 8px 16px;
+	font-size: 16px;
+	border-radius: 5px;
+}
+
+
+ul {
+	list-style: none;
+	padding: 0;
+	margin: 20px;
+}
+
+
+ul li {
+	padding: 10px;
+	font-size: 18px;
+	border-bottom: 1px solid #ccc;
+}
+
+
+ul li.checked {
+	text-decoration: line-through;
+	color: grey;
+}
+
+.close {
+	float: right;
+	color: red;
+	font-weight: bold;
+	margin-right: 10px;
+	cursor: pointer;
+}
+
+
